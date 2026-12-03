@@ -4,13 +4,19 @@ A 3D sci-fi action game made in **Unity** for the **Entertainment Computing II**
 
 Built solo over the semester, from a grey-box prototype to a finished game, with a player character and an NPC that I **modelled and animated from scratch**.
 
-<!-- Gameplay GIF or screenshots go here -->
+<p align="center">
+  <img src="docs/corridor.gif" alt="Running through the corridors of the maze" width="720">
+</p>
 
 ## The Game
 
 Find **three coloured rooms** hidden in a maze and activate the terminal in each one, **in the right order**, to open the final door, all while avoiding an enemy patrolling the corridors. The order is shown to you before you enter the maze. The colours and the order are **randomised every game**, so no two runs are the same.
 
 Shooting, running and taking damage all drain your **energy**, so collect energy packs along the way. A timer tracks how fast you finish.
+
+<p align="center">
+  <img src="docs/lab-room.gif" alt="Entering one of the coloured rooms, with the enemy close by" width="720">
+</p>
 
 ## Features
 
@@ -22,6 +28,14 @@ Shooting, running and taking damage all drain your **energy**, so collect energy
 - **Interface:** an animated start menu, pause menu, energy bar, win and loss screens with the completion time, and subtitles for voice feedback.
 - **Audio:** looping background ambience and event sounds (footsteps, blaster shots, the special attack, doors, and right or wrong terminal feedback).
 - **Polish:** doors that open automatically as you approach, collectible energy packs, and a custom game icon.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/main-menu.jpg" alt="Main menu" width="32%">
+  <img src="docs/player-robot.jpg" alt="The player robot in front of a terminal" width="32%">
+  <img src="docs/enemy-laser.jpg" alt="The enemy shooting its laser at the player" width="32%">
+</p>
 
 ## Built With
 
@@ -56,6 +70,7 @@ The game was built through a series of course assignments:
 
 ```
 README.md
+docs/       # GIFs and screenshots used in this README
 reports/    # My write-ups for each assignment, listing what was implemented
 ```
 
